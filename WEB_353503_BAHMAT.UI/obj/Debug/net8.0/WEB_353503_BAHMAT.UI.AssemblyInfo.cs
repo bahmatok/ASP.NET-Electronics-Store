@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WEB_353503_BAHMAT.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea79b88065228760e9776350e04ab78d26474916")]
 [assembly: System.Reflection.AssemblyProductAttribute("WEB_353503_BAHMAT.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WEB_353503_BAHMAT.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

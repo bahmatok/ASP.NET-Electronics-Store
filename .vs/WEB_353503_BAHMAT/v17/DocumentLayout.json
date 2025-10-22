@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\areas\\admin\\pages\\electronicspage\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|solutionrelative:web_353503_bahmat.ui\\areas\\admin\\pages\\electronicspage\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|solutionrelative:web_353503_bahmat.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|solutionrelative:web_353503_bahmat.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -73,14 +81,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\areas\\admin\\pages\\electronicspage\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|solutionrelative:web_353503_bahmat.ui\\areas\\admin\\pages\\electronicspage\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\areas\\admin\\pages\\electronicspage\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|solutionrelative:web_353503_bahmat.ui\\areas\\admin\\pages\\electronicspage\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|solutionrelative:web_353503_bahmat.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C5B8AE2-F225-43C9-A543-2A4039C31220}|WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj|d:\\study\\5semestr\\sppr\\lr5\\web_353503_bahmat\\web_353503_bahmat.ui\\views\\shared\\_menupartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -186,33 +186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "bootstrap-icons.svg",
-              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
-              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
-              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
-              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACPmwMAAAAAAA==",
-              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAP8SURBVDhPrZRdbJNVGMd/p33b9Qtqt9HZbe2woKxsbGDYpk5DQAkTFcQPjJgY44XGEI3GmBBMNNmVNxoWojei8VITgyzGCwgRyRjJZM5JlvERt0C3dVu3rt3bD7r3bc/xYt0o4CX/5Mn5/uc85/zOgfsppZS4u6\u002Bnp\u002BdYc3PzB6VxlFIrcwGQUpLP58lms71Hjhw5PDExEbvT4S719PSMSillsVj83ygUCnJ4eFgODg7K48eP/xyJRDaVr7eWNwC6uroOd3R0VEsFBSOFzF1GZL7DmP0Rc/o3AP6dNNne1oHT6Qzb7fb6qampy4lEInGPob39NdHY2n74aq6i\u002BvpUP2sL3\u002BCc/ZZC7AyITUgVpBC/yMQcNDzSjs/n01wu18bKysrglStXLqTT6fSyoRC4H93nCz33zudrAqFn2iI2\u002B66aY3hnTjM8vpVf9A8ZqzjElta9yLlRMqabC0M3GBoaQtd1q8/ni5w/f/6nVCoV0wAczXu8Dfvf/\u002BTp7fXvvrxlzLVdfkriWo7\u002B7FGuh19kwnBycWyGrHmDV/xNNLZuoB4/hmHg8XgYGRlZzdIC4O96r7Mjsu6Ng00Da9tyH4vF4TxTopvcugPYsuA2C4TW13Jprkhf8iHEmhDV1VUEAgG8Xi9Wq3WVAgtAQ8Bz4IXG0aoW8ysxP2jiavmBLY8d4OC2AK\u002B3VJOZnsNnr0C4nQwmbMznLaX9KChDC0AD2Lwu9dTj3u\u002BdmXEHX5ufMfmHDbPwD1IpFJJ8UaNKs2Cz2xifWyKZNqhd60ApQNxmFECrDWj2t1pO19uiY\u002BKc5QvlbtstwsrC8mxKpgrzloFhmCwVChSUKg0r1F0PQJu8GtqfHP\u002B1YiDzthoN7in\u002BefGadWuNSygpUUohlQIUQirqkLQGPfg99pLZna8IQFN67NXZm3VL54o7MbNKczttls5wtdhW58br0NDzJgM3kkSTOVCKoM\u002BFx6GtJLB8jmXS8pP5zmS24vf\u002BGW1zSEs11ITrxJnpHGeuz6IME82uUfRUkSy6WIgv8KxFYLPc/gJWUl6RpbAonHuPLh2Kzcx/eW10PHFzOq0M9xoIrUdsfJilugbiShCPJwg7CjzfXIPdunLL98p69E38Ox5Mhi/1X\u002B1rCNjMTMps1DPSPRlfJDGf4lZiAVt6kaYHND7auYFKtx2EWEVGCEE0GuXUqVMndF2PWdfXMhCbYVfEPrujLt43Eqhvde1\u002B4slGv63IJq9Ge62bfU1\u002BXtpai8OmLW\u002BjhAuAsFiIRifo7e09oev6vV9Zd3d3n5RSmqZZCkOaxnIYq7G0WpqmKc\u002BePSuDwWAbK2CXSyn118mTJztL9WV0SgiV95Wzp\u002Bv638DCnU73Sf8B3E0j/55GTsEAAAAASUVORK5CYII=",
-              "WhenOpened": "2025-10-22T15:08:51.887Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "bootstrap-icons.min.css",
-              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
-              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
-              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
-              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACbiAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-10-22T15:08:45.133Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "bootstrap-icons.json",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.json",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.json",
@@ -220,12 +194,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.json",
               "ViewState": "AgIAAB0DAAAAAAAAAADgvysDAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-22T15:08:40.41Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:40.41Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "bootstrap-icons.css",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.css",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.css",
@@ -233,12 +206,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.css",
               "ViewState": "AgIAADUBAAAAAAAAAAAtwEIBAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-10-22T15:08:36.33Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:36.33Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "bootstrap-grid.css.map",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
@@ -246,12 +218,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfLAIAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-10-22T15:08:29.775Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:29.775Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Index.cshtml",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Index.cshtml",
@@ -259,17 +230,16 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Index.cshtml",
               "ViewState": "AgIAABYAAAAAAAAAAAAAACYAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T13:54:45.237Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T13:54:45.237Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\appsettings.json",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\appsettings.json",
-              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\appsettings.json*",
-              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\appsettings.json*",
+              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\appsettings.json",
+              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-10-22T14:12:39.745Z",
@@ -277,7 +247,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Program.cs",
+              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Program.cs",
+              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Program.cs",
+              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:24:09.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
+              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
+              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAASwCUAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T13:50:26.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bootstrap-icons.min.css",
+              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
+              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
+              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
+              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\font\\bootstrap-icons.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACbiAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-22T15:08:45.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bootstrap-icons.svg",
+              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
+              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
+              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
+              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\bootstrap-icons\\bootstrap-icons.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACPmwMAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAP8SURBVDhPrZRdbJNVGMd/p33b9Qtqt9HZbe2woKxsbGDYpk5DQAkTFcQPjJgY44XGEI3GmBBMNNmVNxoWojei8VITgyzGCwgRyRjJZM5JlvERt0C3dVu3rt3bD7r3bc/xYt0o4CX/5Mn5/uc85/zOgfsppZS4u6\u002Bnp\u002BdYc3PzB6VxlFIrcwGQUpLP58lms71Hjhw5PDExEbvT4S719PSMSillsVj83ygUCnJ4eFgODg7K48eP/xyJRDaVr7eWNwC6uroOd3R0VEsFBSOFzF1GZL7DmP0Rc/o3AP6dNNne1oHT6Qzb7fb6qampy4lEInGPob39NdHY2n74aq6i\u002BvpUP2sL3\u002BCc/ZZC7AyITUgVpBC/yMQcNDzSjs/n01wu18bKysrglStXLqTT6fSyoRC4H93nCz33zudrAqFn2iI2\u002B66aY3hnTjM8vpVf9A8ZqzjElta9yLlRMqabC0M3GBoaQtd1q8/ni5w/f/6nVCoV0wAczXu8Dfvf/\u002BTp7fXvvrxlzLVdfkriWo7\u002B7FGuh19kwnBycWyGrHmDV/xNNLZuoB4/hmHg8XgYGRlZzdIC4O96r7Mjsu6Ng00Da9tyH4vF4TxTopvcugPYsuA2C4TW13Jprkhf8iHEmhDV1VUEAgG8Xi9Wq3WVAgtAQ8Bz4IXG0aoW8ysxP2jiavmBLY8d4OC2AK\u002B3VJOZnsNnr0C4nQwmbMznLaX9KChDC0AD2Lwu9dTj3u\u002BdmXEHX5ufMfmHDbPwD1IpFJJ8UaNKs2Cz2xifWyKZNqhd60ApQNxmFECrDWj2t1pO19uiY\u002BKc5QvlbtstwsrC8mxKpgrzloFhmCwVChSUKg0r1F0PQJu8GtqfHP\u002B1YiDzthoN7in\u002BefGadWuNSygpUUohlQIUQirqkLQGPfg99pLZna8IQFN67NXZm3VL54o7MbNKczttls5wtdhW58br0NDzJgM3kkSTOVCKoM\u002BFx6GtJLB8jmXS8pP5zmS24vf\u002BGW1zSEs11ITrxJnpHGeuz6IME82uUfRUkSy6WIgv8KxFYLPc/gJWUl6RpbAonHuPLh2Kzcx/eW10PHFzOq0M9xoIrUdsfJilugbiShCPJwg7CjzfXIPdunLL98p69E38Ox5Mhi/1X\u002B1rCNjMTMps1DPSPRlfJDGf4lZiAVt6kaYHND7auYFKtx2EWEVGCEE0GuXUqVMndF2PWdfXMhCbYVfEPrujLt43Eqhvde1\u002B4slGv63IJq9Ge62bfU1\u002BXtpai8OmLW\u002BjhAuAsFiIRifo7e09oev6vV9Zd3d3n5RSmqZZCkOaxnIYq7G0WpqmKc\u002BePSuDwWAbK2CXSyn118mTJztL9WV0SgiV95Wzp\u002Bv638DCnU73Sf8B3E0j/55GTsEAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-10-22T15:08:51.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "AppDbContextModelSnapshot.cs",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\Migrations\\AppDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.API\\Migrations\\AppDbContextModelSnapshot.cs",
@@ -285,12 +305,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.API\\Migrations\\AppDbContextModelSnapshot.cs",
               "ViewState": "AgIAADIAAAAAAAAAAAAAADUAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T15:08:25.357Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:25.357Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "additional-methods.min.js",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
@@ -298,12 +317,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAADYAwAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-10-22T15:08:23.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:23.088Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "additional-methods.js",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
@@ -311,12 +329,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
               "ViewState": "AgIAADEAAAAAAAAAAAAAADEAAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-10-22T15:08:22.315Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:22.315Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "20251022120022_CreateCategoriesTable.Designer.cs",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.Designer.cs",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.Designer.cs",
@@ -324,25 +341,23 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.Designer.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAhwDgAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T15:08:03.587Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:08:03.587Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "20251022120022_CreateCategoriesTable.cs",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.cs",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.cs",
-              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.cs*",
-              "RelativeToolTip": "WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.cs*",
+              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.cs",
+              "RelativeToolTip": "WEB_353503_BAHMAT.API\\Migrations\\20251022120022_CreateCategoriesTable.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAAACYAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T15:07:58.283Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T15:07:58.283Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Details.cshtml",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Details.cshtml",
@@ -350,25 +365,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Details.cshtml",
               "ViewState": "AgIAACUAAAAAAAAAAAAAAC4AAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T13:57:37.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T13:57:37.537Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
-              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
-              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
-              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml",
-              "ViewState": "AgIAABcAAAAAAAAAAAASwCYAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T13:50:26.057Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Views\\Product\\Index.cshtml",
@@ -376,12 +377,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Views\\Product\\Index.cshtml",
               "ViewState": "AgIAADAAAAAAAAAAAADgvzkAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:42:13.42Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:42:13.42Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "_UserInfoPartial.cshtml",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Views\\Shared\\_UserInfoPartial.cshtml",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Views\\Shared\\_UserInfoPartial.cshtml",
@@ -389,12 +389,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Views\\Shared\\_UserInfoPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:30:08.313Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:30:08.313Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "ApiElectronicsService.cs",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Services\\ElectronicsService\\ApiElectronicsService.cs",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Services\\ElectronicsService\\ApiElectronicsService.cs",
@@ -402,12 +401,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Services\\ElectronicsService\\ApiElectronicsService.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAvwEIAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T14:07:36.954Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:07:36.954Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Edit.cshtml.cs",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml.cs",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml.cs",
@@ -415,12 +413,11 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Edit.cshtml.cs",
               "ViewState": "AgIAAFkAAAAAAAAAAADgv2gAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T13:50:29.998Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T13:50:29.998Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Create.cshtml.cs",
               "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Create.cshtml.cs",
               "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Create.cshtml.cs",
@@ -428,21 +425,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Areas\\Admin\\Pages\\ElectronicsPage\\Create.cshtml.cs",
               "ViewState": "AgIAAEYAAAAAAAAAAADgv1AAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T13:50:53.824Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Program.cs",
-              "RelativeDocumentMoniker": "WEB_353503_BAHMAT.UI\\Program.cs",
-              "ToolTip": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\Program.cs",
-              "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Program.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T14:24:09.794Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T13:50:53.824Z"
             },
             {
               "$type": "Document",
@@ -454,8 +437,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:30:14.51Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:30:14.51Z"
             },
             {
               "$type": "Document",
@@ -467,8 +449,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Views\\Shared\\Components\\Cart\\Default.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:42:24.248Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:42:24.248Z"
             },
             {
               "$type": "Document",
@@ -480,8 +461,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Views\\Shared\\_MenuPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:28:43.05Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:28:43.05Z"
             },
             {
               "$type": "Document",
@@ -493,8 +473,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Controllers\\AdminController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T13:58:52.84Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T13:58:52.84Z"
             },
             {
               "$type": "Document",
@@ -506,8 +485,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Pages\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:04:14.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:04:14.631Z"
             },
             {
               "$type": "Document",
@@ -519,8 +497,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Views\\Shared\\Error.cshtml",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-22T14:30:16.963Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T14:30:16.963Z"
             },
             {
               "$type": "Document",
@@ -532,8 +509,7 @@
               "RelativeToolTip": "WEB_353503_BAHMAT.UI\\Controllers\\ProductController.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAuwC8AAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T13:58:59.248Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-22T13:58:59.248Z"
             },
             {
               "$type": "Document",
