@@ -1,0 +1,29 @@
+﻿header, footer {
+    flex-shrink: 0;
+}
+
+footer {
+    margin-top: auto;
+    width: 100%;
+}
+
+.nav-color {
+    color: rgba(255, 255, 255, 0.5)
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+

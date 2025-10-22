@@ -1,0 +1,908 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Images/asus.j3lzvmhj0a.jpg",
+      "AssetFile": "Images/asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187978"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:21:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j3lzvmhj0a"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/asus.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/asus.jpg",
+      "AssetFile": "Images/asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187978"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:21:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo="
+        }
+      ]
+    },
+    {
+      "Route": "Images/dell.jpg",
+      "AssetFile": "Images/dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s="
+        }
+      ]
+    },
+    {
+      "Route": "Images/dell.ze9hfyy2w2.jpg",
+      "AssetFile": "Images/dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ze9hfyy2w2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/dell.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/hp.ioozuy1yrv.jpg",
+      "AssetFile": "Images/hp.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "138309"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:23:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ioozuy1yrv"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/hp.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/hp.jpg",
+      "AssetFile": "Images/hp.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "138309"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:23:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M="
+        }
+      ]
+    },
+    {
+      "Route": "Images/ipad.6plthf8h77.jpg",
+      "AssetFile": "Images/ipad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "256986"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:41 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6plthf8h77"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/ipad.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/ipad.jpg",
+      "AssetFile": "Images/ipad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "256986"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:41 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk="
+        }
+      ]
+    },
+    {
+      "Route": "Images/iphone.7upk9mxjgv.jpg",
+      "AssetFile": "Images/iphone.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108384"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:26:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7upk9mxjgv"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/iphone.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/iphone.jpg",
+      "AssetFile": "Images/iphone.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108384"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:26:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg="
+        }
+      ]
+    },
+    {
+      "Route": "Images/kindle.jpg",
+      "AssetFile": "Images/kindle.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "386857"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI="
+        }
+      ]
+    },
+    {
+      "Route": "Images/kindle.vhu6qz5zan.jpg",
+      "AssetFile": "Images/kindle.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "386857"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vhu6qz5zan"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/kindle.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/macbook.5uh7q16djv.jpg",
+      "AssetFile": "Images/macbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:22:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5uh7q16djv"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/macbook.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/macbook.jpg",
+      "AssetFile": "Images/macbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:22:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8="
+        }
+      ]
+    },
+    {
+      "Route": "Images/pocketbook.8dw2646cac.jpg",
+      "AssetFile": "Images/pocketbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120954"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:28:05 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8dw2646cac"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/pocketbook.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/pocketbook.jpg",
+      "AssetFile": "Images/pocketbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120954"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:28:05 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM="
+        }
+      ]
+    },
+    {
+      "Route": "Images/s23.3jzvnorodh.jpg",
+      "AssetFile": "Images/s23.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128290"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:03 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3jzvnorodh"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/s23.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/s23.jpg",
+      "AssetFile": "Images/s23.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128290"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:03 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw="
+        }
+      ]
+    },
+    {
+      "Route": "Images/tab.924li66kge.jpg",
+      "AssetFile": "Images/tab.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91824"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:25:46 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "924li66kge"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/tab.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/tab.jpg",
+      "AssetFile": "Images/tab.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91824"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:25:46 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo="
+        }
+      ]
+    },
+    {
+      "Route": "Images/xiaomi.c8rejmfyjt.jpg",
+      "AssetFile": "Images/xiaomi.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99030"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 14:57:27 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c8rejmfyjt"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU="
+        },
+        {
+          "Name": "label",
+          "Value": "Images/xiaomi.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "Images/xiaomi.jpg",
+      "AssetFile": "Images/xiaomi.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99030"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 14:57:27 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU="
+        }
+      ]
+    }
+  ]
+}

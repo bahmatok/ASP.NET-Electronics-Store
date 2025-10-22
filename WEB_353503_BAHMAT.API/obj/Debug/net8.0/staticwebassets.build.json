@@ -1,0 +1,1155 @@
+{
+  "Version": 1,
+  "Hash": "cMTZ1q3/aH7ezznw7nAiDgK872qdBSJ2PNBNqd20wfU=",
+  "Source": "WEB_353503_BAHMAT.API",
+  "BasePath": "_content/WEB_353503_BAHMAT.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WEB_353503_BAHMAT.API\\wwwroot",
+      "Source": "WEB_353503_BAHMAT.API",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/asus#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "j3lzvmhj0a",
+      "Integrity": "j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\asus.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/dell#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ze9hfyy2w2",
+      "Integrity": "Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\dell.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/hp#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ioozuy1yrv",
+      "Integrity": "sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\hp.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/ipad#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6plthf8h77",
+      "Integrity": "GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\ipad.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/iphone#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7upk9mxjgv",
+      "Integrity": "Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\iphone.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/kindle#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vhu6qz5zan",
+      "Integrity": "47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\kindle.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/macbook#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5uh7q16djv",
+      "Integrity": "DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\macbook.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/pocketbook#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8dw2646cac",
+      "Integrity": "XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\pocketbook.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/s23#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3jzvnorodh",
+      "Integrity": "n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\s23.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/tab#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "924li66kge",
+      "Integrity": "0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\tab.jpg"
+    },
+    {
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
+      "SourceId": "WEB_353503_BAHMAT.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "BasePath": "_content/WEB_353503_BAHMAT.API",
+      "RelativePath": "Images/xiaomi#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c8rejmfyjt",
+      "Integrity": "pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\xiaomi.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Images/asus.j3lzvmhj0a.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187978"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:21:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j3lzvmhj0a"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/asus.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo="
+        }
+      ]
+    },
+    {
+      "Route": "Images/asus.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "187978"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:21:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7y0t907WdF8d4k74tlRU6pO1el+Fbu7knj9I9KEhUo="
+        }
+      ]
+    },
+    {
+      "Route": "Images/dell.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s="
+        }
+      ]
+    },
+    {
+      "Route": "Images/dell.ze9hfyy2w2.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "188711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ze9hfyy2w2"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/dell.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fd/0UaT0WzLY5irKF1oQ0S6CQhMjUXcYVFxMIpqSB6s="
+        }
+      ]
+    },
+    {
+      "Route": "Images/hp.ioozuy1yrv.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "138309"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:23:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ioozuy1yrv"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/hp.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M="
+        }
+      ]
+    },
+    {
+      "Route": "Images/hp.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "138309"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:23:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sp2ujPOt4gIS5wmaYZbXs4P/CtQHZBaTRWdsJxm2V5M="
+        }
+      ]
+    },
+    {
+      "Route": "Images/ipad.6plthf8h77.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "256986"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6plthf8h77"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/ipad.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk="
+        }
+      ]
+    },
+    {
+      "Route": "Images/ipad.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "256986"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:24:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GiCm+CBjtnlyF10Cd2AMnP7jzdg0A4d3qPtLiVzLIhk="
+        }
+      ]
+    },
+    {
+      "Route": "Images/iphone.7upk9mxjgv.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108384"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:26:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7upk9mxjgv"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/iphone.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg="
+        }
+      ]
+    },
+    {
+      "Route": "Images/iphone.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108384"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:26:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ma+0y0ctCiXNEjA3BtexiIP2ZVB0oPwwEQqcBTmJZRg="
+        }
+      ]
+    },
+    {
+      "Route": "Images/kindle.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "386857"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI="
+        }
+      ]
+    },
+    {
+      "Route": "Images/kindle.vhu6qz5zan.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "386857"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vhu6qz5zan"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/kindle.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47X3uE66rZtJST+QA8G+TK6KpZc7ajZx2nqD3w45TJI="
+        }
+      ]
+    },
+    {
+      "Route": "Images/macbook.5uh7q16djv.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:22:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5uh7q16djv"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/macbook.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8="
+        }
+      ]
+    },
+    {
+      "Route": "Images/macbook.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:22:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DfR8DqiZZ0d1lizpH95UuU0mlP62QgG30oQPU5pOMt8="
+        }
+      ]
+    },
+    {
+      "Route": "Images/pocketbook.8dw2646cac.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120954"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:28:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8dw2646cac"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/pocketbook.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM="
+        }
+      ]
+    },
+    {
+      "Route": "Images/pocketbook.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "120954"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:28:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMYVeyMSjRhtB2kzaDJydL8T5uaQPpn94amUJzi2tkM="
+        }
+      ]
+    },
+    {
+      "Route": "Images/s23.3jzvnorodh.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128290"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3jzvnorodh"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/s23.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw="
+        }
+      ]
+    },
+    {
+      "Route": "Images/s23.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "128290"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:27:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n0zhaUJvG2cBhffp28B6PrfZka2vmQmH63Ao19vPoQw="
+        }
+      ]
+    },
+    {
+      "Route": "Images/tab.924li66kge.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91824"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:25:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "924li66kge"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/tab.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo="
+        }
+      ]
+    },
+    {
+      "Route": "Images/tab.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91824"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 07 Sep 2025 17:25:46 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0ZFLLIhvar8zGUeeOoTB9dufAoy5qn8KjKFPJ5rFkRo="
+        }
+      ]
+    },
+    {
+      "Route": "Images/xiaomi.c8rejmfyjt.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99030"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 14:57:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c8rejmfyjt"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/xiaomi.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU="
+        }
+      ]
+    },
+    {
+      "Route": "Images/xiaomi.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99030"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 22 Oct 2025 14:57:27 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pAM3IdLMsNr2ruW8oxvbVSbumejVzk6v7GlKZMXbxmU="
+        }
+      ]
+    }
+  ]
+}

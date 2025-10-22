@@ -1,0 +1,11 @@
+wwwroot\Images\asus.jpg
+wwwroot\Images\dell.jpg
+wwwroot\Images\hp.jpg
+wwwroot\Images\ipad.jpg
+wwwroot\Images\iphone.jpg
+wwwroot\Images\kindle.jpg
+wwwroot\Images\macbook.jpg
+wwwroot\Images\pocketbook.jpg
+wwwroot\Images\s23.jpg
+wwwroot\Images\tab.jpg
+wwwroot\Images\xiaomi.jpg

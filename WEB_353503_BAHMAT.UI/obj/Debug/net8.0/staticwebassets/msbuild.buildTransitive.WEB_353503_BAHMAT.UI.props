@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\WEB_353503_BAHMAT.UI.props" />
+</Project>

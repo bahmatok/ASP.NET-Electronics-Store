@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\WEB_353503_BAHMAT.API.props" />
+</Project>

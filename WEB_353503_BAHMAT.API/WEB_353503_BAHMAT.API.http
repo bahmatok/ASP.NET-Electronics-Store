@@ -1,0 +1,6 @@
+@WEB_353503_BAHMAT.API_HostAddress = http://localhost:5197
+
+GET {{WEB_353503_BAHMAT.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

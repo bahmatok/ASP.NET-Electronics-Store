@@ -1,0 +1,11 @@
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\bin\Debug\net9.0\WEB_353503_BAHMAT.Domain.deps.json
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\bin\Debug\net9.0\WEB_353503_BAHMAT.Domain.dll
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\bin\Debug\net9.0\WEB_353503_BAHMAT.Domain.pdb
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\WEB_353503_BAHMAT.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\WEB_353503_BAHMAT.Domain.AssemblyInfoInputs.cache
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\WEB_353503_BAHMAT.Domain.AssemblyInfo.cs
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\WEB_353503_BAHMAT.Domain.csproj.CoreCompileInputs.cache
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\WEB_353503_BAHMAT.Domain.dll
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\refint\WEB_353503_BAHMAT.Domain.dll
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\WEB_353503_BAHMAT.Domain.pdb
+D:\Study\5 semestr\SPPR\LR3\WEB_353503_BAHMAT\WEB_353503_BAHMAT.Domain\obj\Debug\net9.0\ref\WEB_353503_BAHMAT.Domain.dll

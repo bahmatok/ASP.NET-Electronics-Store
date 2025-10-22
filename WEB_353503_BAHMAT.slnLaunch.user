@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
