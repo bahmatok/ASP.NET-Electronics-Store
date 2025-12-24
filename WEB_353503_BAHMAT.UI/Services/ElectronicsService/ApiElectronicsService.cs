@@ -1,5 +1,6 @@
 ﻿using WEB_353503_BAHMAT.Domain.Entities;
 using WEB_353503_BAHMAT.Domain.Models;
+using WEB_353503_BAHMAT.UI.Services.Authentication;
 using WEB_353503_BAHMAT.UI.Services.CategoryService;
 using WEB_353503_BAHMAT.UI.Services.FIleService;
 
@@ -9,11 +10,13 @@ namespace WEB_353503_BAHMAT.UI.Services.ElectronicsService
     {
         private readonly HttpClient _httpClient;
         private readonly IFileService _fileService;
+        private readonly ITokenAccessor _tokenAccessor;
 
-        public ApiElectronicsService(HttpClient httpClient, IFileService fileService)
+        public ApiElectronicsService(HttpClient httpClient, IFileService fileService, ITokenAccessor tokenAccessor)
         {
             _httpClient = httpClient;
             _fileService = fileService;
+            _tokenAccessor = tokenAccessor;
         }
 
         public async Task<ResponseData<ListModel<Electronics>>> GetProductListAsync(string? categoryNormalizedName, int pageNo = 1, int pageSize = int.MaxValue)
@@ -31,6 +34,15 @@ namespace WEB_353503_BAHMAT.UI.Services.ElectronicsService
 
         public async Task<ResponseData<Electronics>> CreateProductAsync(Electronics product, IFormFile? formFile)
         {
+            try
+            {
+                await _tokenAccessor.SetAuthorizationHeaderAsync(_httpClient, false);
+            }
+            catch (Exception e)
+            {
+                return ResponseData<Electronics>.Error($"Объект не добавлен. Error: {e.Message}");
+            }
+
             HttpResponseMessage response;
 
             if (formFile != null)
@@ -57,6 +69,15 @@ namespace WEB_353503_BAHMAT.UI.Services.ElectronicsService
 
         public async Task UpdateProductAsync(int id, Electronics product, IFormFile? formFile)
         {
+            try
+            {
+                await _tokenAccessor.SetAuthorizationHeaderAsync(_httpClient, false);
+            }
+            catch (Exception e)
+            {
+                throw new HttpRequestException($"Ошибка обновления. Error: {e.Message}");
+            }
+
             HttpResponseMessage response;
 
             if (formFile != null)
@@ -78,6 +99,15 @@ namespace WEB_353503_BAHMAT.UI.Services.ElectronicsService
 
         public async Task DeleteProductAsync(int id)
         {
+            try
+            {
+                await _tokenAccessor.SetAuthorizationHeaderAsync(_httpClient, false);
+            }
+            catch (Exception e)
+            {
+                throw new HttpRequestException($"Ошибка удаления. Error: {e.Message}");
+            }
+
             var response = await _httpClient.DeleteAsync($"electronics/{id}");
             response.EnsureSuccessStatusCode();
         }

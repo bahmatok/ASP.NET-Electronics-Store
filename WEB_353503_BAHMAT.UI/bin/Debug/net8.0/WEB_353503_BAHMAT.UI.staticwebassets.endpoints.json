@@ -249,6 +249,88 @@
       ]
     },
     {
+      "Route": "images/de81929a-44d1-44c2-a245-bd847620709d.ekqrd22bkf.jpg",
+      "AssetFile": "images/de81929a-44d1-44c2-a245-bd847620709d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "48130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wuvuDEl3+Dn7uMtay7GAj/B+/JLV0xEJUNPVR/upApQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 22:30:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ekqrd22bkf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wuvuDEl3+Dn7uMtay7GAj/B+/JLV0xEJUNPVR/upApQ="
+        },
+        {
+          "Name": "label",
+          "Value": "images/de81929a-44d1-44c2-a245-bd847620709d.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/de81929a-44d1-44c2-a245-bd847620709d.jpg",
+      "AssetFile": "images/de81929a-44d1-44c2-a245-bd847620709d.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "48130"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wuvuDEl3+Dn7uMtay7GAj/B+/JLV0xEJUNPVR/upApQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 03 Dec 2025 22:30:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wuvuDEl3+Dn7uMtay7GAj/B+/JLV0xEJUNPVR/upApQ="
+        }
+      ]
+    },
+    {
       "Route": "images/default-profile-picture.png",
       "AssetFile": "images/default-profile-picture.png",
       "Selectors": [],
@@ -1069,7 +1151,7 @@
       ]
     },
     {
-      "Route": "js/site.6b9nfc4n3r.js",
+      "Route": "js/site.ad3hwk5lw4.js",
       "AssetFile": "js/site.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -1083,7 +1165,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "230"
+          "Value": "838"
         },
         {
           "Name": "Content-Type",
@@ -1091,21 +1173,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0=\""
+          "Value": "\"slTkYW+yV9roVPTkNCkrUZ7V2nnp91n3eza95j5XXPQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 03 Sep 2025 16:11:38 GMT"
+          "Value": "Mon, 08 Dec 2025 13:30:49 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "6b9nfc4n3r"
+          "Value": "ad3hwk5lw4"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0="
+          "Value": "sha256-slTkYW+yV9roVPTkNCkrUZ7V2nnp91n3eza95j5XXPQ="
         },
         {
           "Name": "label",
@@ -1128,7 +1210,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "230"
+          "Value": "838"
         },
         {
           "Name": "Content-Type",
@@ -1136,17 +1218,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0=\""
+          "Value": "\"slTkYW+yV9roVPTkNCkrUZ7V2nnp91n3eza95j5XXPQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 03 Sep 2025 16:11:38 GMT"
+          "Value": "Mon, 08 Dec 2025 13:30:49 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0="
+          "Value": "sha256-slTkYW+yV9roVPTkNCkrUZ7V2nnp91n3eza95j5XXPQ="
         }
       ]
     },

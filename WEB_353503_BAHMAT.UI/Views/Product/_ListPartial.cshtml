@@ -1,0 +1,45 @@
+@model WEB_353503_BAHMAT.Domain.Models.ListModel<WEB_353503_BAHMAT.Domain.Entities.Electronics>
+
+@{
+    var request = ViewContext.HttpContext.Request;
+    var returnUrl = request.Path + request.QueryString.ToUriComponent();
+    string? category = request.Query["category"].ToString();
+}
+
+<div class="row mt-3">
+    @foreach (var item in Model.Items)
+    {
+        <div class="col-sm-6 col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-header text-center bg-white">
+                    <img src="@item.ImagePath" class="card-img-top" style="max-width: 200px; height: 100%" />
+                </div>
+                <div class="card-body">
+                    <p class="card-title fs-3 fw-bold">@item.Name</p>
+                    <p class="card-text fs-5 fw-light">@item.Description</p>
+                    <p class="card-text fs-5 fw-light">Цена: @item.Price руб.</p>
+                </div>
+                <div class="card-footer text-center">
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <a asp-controller="Cart" asp-action="Add" asp-route-id="@item.Id" asp-route-returnUrl="@returnUrl"
+                           class="btn btn-primary">
+                            Добавить в корзину
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                    }
+                    else
+                    {
+                        <a asp-controller="Account" asp-action="Login" class="btn btn-primary">
+                            Войдите для добавления в корзину
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<pager current-page="@Model.CurrentPage" total-pages="@Model.TotalPages" category="@category"></pager>
+

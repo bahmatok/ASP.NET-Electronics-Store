@@ -1,6 +1,7 @@
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\images\asus.jpg
+wwwroot\images\de81929a-44d1-44c2-a245-bd847620709d.jpg
 wwwroot\images\default-profile-picture.png
 wwwroot\images\dell.jpg
 wwwroot\images\hp.jpg

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj": {}
+    "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj": {}
   },
   "projects": {
-    "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj": {
+    "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj",
+        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj",
         "projectName": "WEB_353503_BAHMAT.API",
-        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj",
+        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\WEB_353503_BAHMAT.API.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\obj\\",
+        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
-                "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj"
+              "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
+                "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj"
               }
             }
           }
@@ -55,6 +55,14 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.Authentication.OpenIdConnect": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[8.0.11, )"
@@ -76,6 +84,14 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Caching.Hybrid": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Caching.StackExchangeRedis": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             },
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
@@ -109,14 +125,14 @@
         }
       }
     },
-    "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
+    "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
+        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
         "projectName": "WEB_353503_BAHMAT.Domain",
-        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
+        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\obj\\",
+        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

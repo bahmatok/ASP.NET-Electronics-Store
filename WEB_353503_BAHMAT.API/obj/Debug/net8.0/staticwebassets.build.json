@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "cMTZ1q3/aH7ezznw7nAiDgK872qdBSJ2PNBNqd20wfU=",
+  "Hash": "8/KZpVaHi8xEx7ivUQJtws6narejF1VUln8FscrX3cU=",
   "Source": "WEB_353503_BAHMAT.API",
   "BasePath": "_content/WEB_353503_BAHMAT.API",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "WEB_353503_BAHMAT.API\\wwwroot",
       "Source": "WEB_353503_BAHMAT.API",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/asus#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -38,10 +38,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\asus.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/dell#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -59,10 +59,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\dell.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/hp#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -80,10 +80,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\hp.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/ipad#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -101,10 +101,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\ipad.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/iphone#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -122,10 +122,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\iphone.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/kindle#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -143,10 +143,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\kindle.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/macbook#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -164,10 +164,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\macbook.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/pocketbook#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -185,10 +185,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\pocketbook.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/s23#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -206,10 +206,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\s23.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/tab#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -227,10 +227,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\tab.jpg"
     },
     {
-      "Identity": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
+      "Identity": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
       "SourceId": "WEB_353503_BAHMAT.API",
       "SourceType": "Discovered",
-      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
+      "ContentRoot": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\",
       "BasePath": "_content/WEB_353503_BAHMAT.API",
       "RelativePath": "Images/xiaomi#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -251,7 +251,7 @@
   "Endpoints": [
     {
       "Route": "Images/asus.j3lzvmhj0a.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -296,7 +296,7 @@
     },
     {
       "Route": "Images/asus.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\asus.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -333,7 +333,7 @@
     },
     {
       "Route": "Images/dell.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -370,7 +370,7 @@
     },
     {
       "Route": "Images/dell.ze9hfyy2w2.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\dell.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -415,7 +415,7 @@
     },
     {
       "Route": "Images/hp.ioozuy1yrv.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -460,7 +460,7 @@
     },
     {
       "Route": "Images/hp.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\hp.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -497,7 +497,7 @@
     },
     {
       "Route": "Images/ipad.6plthf8h77.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -542,7 +542,7 @@
     },
     {
       "Route": "Images/ipad.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\ipad.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -579,7 +579,7 @@
     },
     {
       "Route": "Images/iphone.7upk9mxjgv.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -624,7 +624,7 @@
     },
     {
       "Route": "Images/iphone.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\iphone.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -661,7 +661,7 @@
     },
     {
       "Route": "Images/kindle.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -698,7 +698,7 @@
     },
     {
       "Route": "Images/kindle.vhu6qz5zan.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\kindle.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -743,7 +743,7 @@
     },
     {
       "Route": "Images/macbook.5uh7q16djv.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -788,7 +788,7 @@
     },
     {
       "Route": "Images/macbook.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\macbook.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -825,7 +825,7 @@
     },
     {
       "Route": "Images/pocketbook.8dw2646cac.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -870,7 +870,7 @@
     },
     {
       "Route": "Images/pocketbook.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\pocketbook.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -907,7 +907,7 @@
     },
     {
       "Route": "Images/s23.3jzvnorodh.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -952,7 +952,7 @@
     },
     {
       "Route": "Images/s23.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\s23.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -989,7 +989,7 @@
     },
     {
       "Route": "Images/tab.924li66kge.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1034,7 +1034,7 @@
     },
     {
       "Route": "Images/tab.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\tab.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1071,7 +1071,7 @@
     },
     {
       "Route": "Images/xiaomi.c8rejmfyjt.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -1116,7 +1116,7 @@
     },
     {
       "Route": "Images/xiaomi.jpg",
-      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
+      "AssetFile": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.API\\wwwroot\\Images\\xiaomi.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {

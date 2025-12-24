@@ -1,5 +1,7 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.EntityFrameworkCore;
 using WEB_353503_BAHMAT.API.Data;
+using WEB_353503_BAHMAT.API.Models;
 using WEB_353503_BAHMAT.API.Services.CategoryService;
 using WEB_353503_BAHMAT.API.Services.ElectronicsService;
 
@@ -13,8 +15,43 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddControllers();
+
+// Настройка аутентификации Keycloak
+var authServer = builder.Configuration
+    .GetSection("AuthServer")
+    .Get<AuthServerData>();
+
+// Добавить сервис аутентификации
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, o =>
+    {
+        // Адрес метаданных конфигурации OpenID
+        o.MetadataAddress = $"{authServer.Host}/realms/{authServer.Realm}/.well-known/openid-configuration";
+        // Authority сервера аутентификации
+        o.Authority = $"{authServer.Host}/realms/{authServer.Realm}";
+        // Audience для токена JWT
+        o.Audience = "account";
+        // Запретить HTTPS для использования локальной версии Keycloak
+        // В рабочем проекте должно быть true
+        o.RequireHttpsMetadata = false;
+    });
+
+// Опишите политику авторизации «admin», требующую наличие Claim с именем «role» и значением «POWER-USER».
+builder.Services.AddAuthorization(opt =>
+{
+    opt.AddPolicy("admin", p => p.RequireRole("POWER-USER"));
+});
+
 builder.Services.AddScoped<ICategoryService, CategoryService>();
 builder.Services.AddScoped<IElectronicsService, ElectronicsService>();
+
+// Кэширование
+builder.Services.AddHybridCache();
+builder.Services.AddStackExchangeRedisCache(opt =>
+{
+    opt.InstanceName = "labs_";
+    opt.Configuration = builder.Configuration.GetConnectionString("Redis");
+});
 
 
 var app = builder.Build();
@@ -44,6 +81,9 @@ if (app.Environment.IsDevelopment())
 app.UseStaticFiles();
 
 app.UseHttpsRedirection();
+
+app.UseAuthentication();
+app.UseAuthorization();
 
 var summaries = new[]
 {

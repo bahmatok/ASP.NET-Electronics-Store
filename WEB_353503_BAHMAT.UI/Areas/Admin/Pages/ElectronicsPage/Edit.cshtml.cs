@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
@@ -9,6 +10,7 @@ using System.IO;
 
 namespace WEB_353503_BAHMAT.UI.Areas.Admin.Pages.ElectronicsPage
 {
+    [Authorize(Policy = "admin")]
     public class EditModel : PageModel
     {
         private readonly IElectronicsService _electronicsService;
@@ -65,7 +67,7 @@ namespace WEB_353503_BAHMAT.UI.Areas.Admin.Pages.ElectronicsPage
                 var imageUrl = await UploadImageToApiAsync(Upload);
                 if (string.IsNullOrEmpty(imageUrl))
                 {
-                    ModelState.AddModelError("", "Не удалось загрузить изображение.");
+                    ModelState.AddModelError("", "пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ.");
                     return Page();
                 }
 

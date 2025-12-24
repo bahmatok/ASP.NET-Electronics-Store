@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using WEB_353503_BAHMAT.Domain.Entities;
@@ -20,6 +21,7 @@ namespace WEB_353503_BAHMAT.API.Controllers
         }
 
         [HttpGet]
+        [AllowAnonymous]
         public async Task<ActionResult<ResponseData<List<Category>>>> GetCategories()
         {
             var result = await _categoryService.GetCategoryListAsync();

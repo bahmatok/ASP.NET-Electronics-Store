@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using WEB_353503_BAHMAT.Domain.Entities;
@@ -5,6 +6,7 @@ using WEB_353503_BAHMAT.UI.Services.ElectronicsService;
 
 namespace WEB_353503_BAHMAT.UI.Areas.Admin.Pages.ElectronicsPage
 {
+    [Authorize(Policy = "admin")]
     public class IndexModel : PageModel
     {
         private readonly IElectronicsService _electronicsService;

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj": {}
+    "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj": {}
   },
   "projects": {
-    "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
+    "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
+        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
         "projectName": "WEB_353503_BAHMAT.Domain",
-        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
+        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\obj\\",
+        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -70,14 +70,14 @@
         }
       }
     },
-    "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj": {
+    "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj",
+        "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj",
         "projectName": "WEB_353503_BAHMAT.UI",
-        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj",
+        "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\WEB_353503_BAHMAT.UI.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\obj\\",
+        "outputPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.UI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -99,8 +99,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
-                "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj"
+              "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj": {
+                "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj"
               }
             }
           }
@@ -129,6 +129,14 @@
               "target": "Package",
               "version": "[4.7.0, )"
             },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.Authentication.OpenIdConnect": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[9.0.8, )"
@@ -146,6 +154,22 @@
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[9.0.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Serilog.Settings.Configuration": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[6.0.0, )"
             }
           },
           "imports": [

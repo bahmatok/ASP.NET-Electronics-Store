@@ -73,17 +73,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/ElectronicsListResponseData"
+                  "$ref": "#/components/schemas/ElectronicsListModelResponseData"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ElectronicsListResponseData"
+                  "$ref": "#/components/schemas/ElectronicsListModelResponseData"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ElectronicsListResponseData"
+                  "$ref": "#/components/schemas/ElectronicsListModelResponseData"
                 }
               }
             }
@@ -341,15 +341,32 @@
         },
         "additionalProperties": false
       },
-      "ElectronicsListResponseData": {
+      "ElectronicsListModel": {
         "type": "object",
         "properties": {
-          "data": {
+          "items": {
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/Electronics"
             },
             "nullable": true
+          },
+          "currentPage": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalPages": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ElectronicsListModelResponseData": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/ElectronicsListModel"
           },
           "successfull": {
             "type": "boolean"

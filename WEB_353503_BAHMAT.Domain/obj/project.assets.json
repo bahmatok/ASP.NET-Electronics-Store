@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
+      "projectUniqueName": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
       "projectName": "WEB_353503_BAHMAT.Domain",
-      "projectPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
+      "projectPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\WEB_353503_BAHMAT.Domain.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "D:\\Study\\5semestr\\SPPR\\LR5\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\obj\\",
+      "outputPath": "D:\\Study\\5semestr\\SPPR\\LR10\\WEB_353503_BAHMAT\\WEB_353503_BAHMAT.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

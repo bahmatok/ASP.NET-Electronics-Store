@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
@@ -8,6 +9,7 @@ using System.Net.Http.Headers;
 
 namespace WEB_353503_BAHMAT.UI.Areas.Admin.Pages.ElectronicsPage
 {
+    [Authorize(Policy = "admin")]
     public class CreateModel : PageModel
     {
         private readonly IElectronicsService _electronicsService;
@@ -46,7 +48,7 @@ namespace WEB_353503_BAHMAT.UI.Areas.Admin.Pages.ElectronicsPage
                 var imageUrl = await UploadImageToApiAsync(ImageFile);
                 if (string.IsNullOrEmpty(imageUrl))
                 {
-                    ModelState.AddModelError("", "Не удалось загрузить изображение.");
+                    ModelState.AddModelError("", "пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ.");
                     return Page();
                 }
 
@@ -59,7 +61,7 @@ namespace WEB_353503_BAHMAT.UI.Areas.Admin.Pages.ElectronicsPage
                 return RedirectToPage("./Index");
             }
 
-            ModelState.AddModelError("", "Не удалось создать мотоцикл: " + response.ErrorMessage);
+            ModelState.AddModelError("", "пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ: " + response.ErrorMessage);
             return Page();
         }
 

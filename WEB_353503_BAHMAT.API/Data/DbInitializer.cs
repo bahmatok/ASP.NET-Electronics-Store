@@ -42,7 +42,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "ASUS ROG Strix G15",
                     Description = "Игровой ноутбук с процессором Intel Core i7, видеокартой NVIDIA RTX 3060, 16GB RAM и SSD 512GB. Идеален для игр и работы с графикой.",
                     Price = 1299.99,
-                    ImagePath = "images/asus.jpg",
+                    ImagePath = $"{baseUrl}/Images/asus.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("laptops"))
                 },
@@ -51,7 +51,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "Apple MacBook Air M2",
                     Description = "Ультрабук с чипом Apple M2, 13.6-дюймовым дисплеем Retina, 8GB RAM и SSD 256GB. Отличная автономность и производительность.",
                     Price = 2299.99,
-                    ImagePath = "images/macbook.jpg",
+                    ImagePath = $"{baseUrl}/Images/macbook.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("laptops"))
                 },
@@ -60,7 +60,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "HP Pavilion Gaming Desktop",
                     Description = "Игровой компьютер с процессором AMD Ryzen 5, видеокартой NVIDIA GTX 1660, 16GB RAM и HDD 1TB + SSD 256GB.",
                     Price = 999.99,
-                    ImagePath = "images/hp.jpg",
+                    ImagePath = $"{baseUrl}/Images/hp.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("computers"))
                 },
@@ -69,7 +69,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "Dell OptiPlex 3090",
                     Description = "Офисный компьютер с процессором Intel Core i5, интегрированной графикой, 8GB RAM и SSD 512GB. Надежный и энергоэффективный.",
                     Price = 1499.99,
-                    ImagePath = "images/dell.jpg",
+                    ImagePath = $"{baseUrl}/Images/dell.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("computers"))
                 },
@@ -78,7 +78,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "Apple iPad Pro 12.9",
                     Description = "Флагманский планшет с дисплеем Liquid Retina XDR, чипом M1, поддержкой Apple Pencil и Magic Keyboard.",
                     Price = 1099.99,
-                    ImagePath = "images/ipad.jpg",
+                    ImagePath = $"{baseUrl}/Images/ipad.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("tablets"))
                 },
@@ -87,7 +87,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "Samsung Galaxy Tab S8",
                     Description = "Android-планшет с 11-дюймовым дисплеем, процессором Snapdragon 8 Gen 1, S Pen в комплекте.",
                     Price = 699.99,
-                    ImagePath = "images/tab.jpg",
+                    ImagePath = $"{baseUrl}/Images/tab.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("tablets"))
                 },
@@ -96,7 +96,7 @@ namespace WEB_353503_BAHMAT.API.Data
                     Name = "iPhone 14 Pro",
                     Description = "Смартфон Apple с дисплеем Super Retina XDR, процессором A16 Bionic, тройной камерой 48MP и функцией Dynamic Island.",
                     Price = 999.99,
-                    ImagePath = "images/iphone.jpg",
+                    ImagePath = $"{baseUrl}/Images/iphone.jpg",
                     ImageMimeType = "image/jpeg",
                     Category = categories.First(c => c.NormalizedName.Equals("phones"))
                 },
@@ -131,7 +131,6 @@ namespace WEB_353503_BAHMAT.API.Data
 
             await context.Electronics.AddRangeAsync(electronics);
             await context.SaveChangesAsync();
-            Console.WriteLine("РАБОТАЕТ");
         }
     }
 }

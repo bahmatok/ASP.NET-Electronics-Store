@@ -1,10 +1,12 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using WEB_353503_BAHMAT.UI.Extensions;
 using WEB_353503_BAHMAT.UI.Services.CategoryService;
 using WEB_353503_BAHMAT.UI.Services.ElectronicsService;
 
 namespace WEB_353503_BAHMAT.UI.Controllers
 {
+    [Route("Catalog")]
     public class ProductController : Controller
     {
         private readonly IElectronicsService _electroncsService;
@@ -21,6 +23,8 @@ namespace WEB_353503_BAHMAT.UI.Controllers
             _configuration = configuration;
         }
 
+        [Route("")]
+        [Route("{category?}")]
         public async Task<IActionResult> Index(string? category, int pageNo = 1)
         {
             var categoriesResponse = await _categoryService.GetCategoryListAsync();
@@ -40,17 +44,23 @@ namespace WEB_353503_BAHMAT.UI.Controllers
             var currentCategory = category;
             if (string.IsNullOrEmpty(currentCategory))
             {
-                currentCategory = "Вся Электронка";
+                currentCategory = "Вся Электроника";
             }
             else
             {
                 var selectedCategory = categoriesResponse.Data?.FirstOrDefault(c => c.NormalizedName == currentCategory);
-                currentCategory = selectedCategory?.Name ?? "Вся Электронка";
+                currentCategory = selectedCategory?.Name ?? "Вся Электроника";
             }
 
             ViewBag.CurrentCategory = currentCategory;
             ViewBag.CurrentPage = pageNo;
             ViewBag.TotalPages = productResponse.Data?.TotalPages ?? 0;
+
+            // Проверка на Ajax-запрос
+            if (Request.IsAjaxRequest())
+            {
+                return PartialView("_ListPartial", productResponse.Data);
+            }
 
             return View(productResponse.Data);
         }
